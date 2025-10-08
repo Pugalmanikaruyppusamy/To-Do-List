@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>TO-DO List</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color:;
+            font-style: italic;
+            align-items: center;
+            margin:100px 500px;
+            padding: 20px;
+            color:blueviolet;
+        }
+        input {
+            padding: 8px;
+            font-size: 16px;
+        }
+        button {
+            padding: 8px 12px;
+            font-size: 16px;
+            margin-left: 5px;
+            background-color:grey;
+            color:black;
+        }
+        ul {
+            margin-top: 20px;
+        }
+        li {
+            padding: 5px 0;
+        }
+       input{
+        background-color:white;
+       }
+        ul li {
+            color:blueviolet;
+            font-size: 20px;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <h1>My TO-DO List</h1>
+    <input type="text" id="todoInput" placeholder="Enter a new task" class="input" />
+    <button onclick="addItem()" class="button">Add</button>
+
+    <ul id="todoList" class="list">
+    </ul>
+
+    <script src="Week6(3).js"></script>
+</body>
+</html>
